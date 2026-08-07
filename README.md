@@ -76,6 +76,7 @@ The best agent skills, MCP servers, plugins and subagents for AI coding agents l
 - [analyst](https://github.com/yeachan-heo/oh-my-claudecode) — Pre-planning consultant for requirements analysis (Opus) ⭐38,128
 - [gemini-research-expert](https://github.com/madslorentzen/ai-job-search) — Use this agent when the user needs to perform research tasks, gather information from… ⭐27,809
 - [changelog](https://github.com/activepieces/activepieces) — Writes changelog entries for Activepieces releases. Produces enterprise-grade,… ⭐23,432
+- [video-router](https://github.com/Orkas-AI/Orkas-VideoStudio/tree/main/packages/skills/video-router) — Routes video requests to local composition, editing, generation, or an automatic plan pipeline ⭐521
 
 ---
 
