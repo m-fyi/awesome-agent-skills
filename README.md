@@ -50,6 +50,7 @@ The best agent skills, MCP servers, plugins and subagents for AI coding agents l
 - [scrapling](https://github.com/d4vinci/scrapling) — Web scraping with stealth HTTP, real browsers, and Cloudflare bypass. CSS selectors… ⭐71,547
 - [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 18 Lessons to Get Started Building AI Agents ⭐70,536
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model… ⭐66,701
+- [agent-qa](https://github.com/vostride/agent-qa) — Natural-language web and mobile QA with persistent memory, run evidence, and failure triage over MCP ⭐817
 
 ## Plugins
 
