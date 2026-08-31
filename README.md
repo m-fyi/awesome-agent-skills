@@ -32,7 +32,7 @@ The best agent skills, MCP servers, plugins and subagents for AI coding agents l
 - [skill-writer](https://github.com/pytorch/pytorch) — Guide users through creating Agent Skills for Claude Code. Use when the user wants to… ⭐102,029
 - [playwright-dev](https://github.com/microsoft/playwright) — Explains how to develop Playwright - add APIs, MCP tools, CLI commands, and vendor… ⭐93,586
 - [caveman](https://github.com/juliusbrussee/caveman) — Ultra-compressed communication mode. Cuts output tokens 65% (measured) by speaking like… ⭐93,131
-- [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) — 71 open-source Agent Skills for Claude Code and Codex: code review and A–F grading, AI evals, CI gates, design, copy, SEO, and app shipping.
+- [suede-creator-skills](https://github.com/JasonColapietro/suede-creator-skills) — Open-source Agent Skills for Claude Code and Codex: code review and A–F grading, AI evals, CI gates, design, copy, SEO, and app shipping.
 
 ## MCP Servers
 
