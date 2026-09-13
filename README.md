@@ -76,6 +76,7 @@ The best agent skills, MCP servers, plugins and subagents for AI coding agents l
 - [analyst](https://github.com/yeachan-heo/oh-my-claudecode) — Pre-planning consultant for requirements analysis (Opus) ⭐38,128
 - [gemini-research-expert](https://github.com/madslorentzen/ai-job-search) — Use this agent when the user needs to perform research tasks, gather information from… ⭐27,809
 - [changelog](https://github.com/activepieces/activepieces) — Writes changelog entries for Activepieces releases. Produces enterprise-grade,… ⭐23,432
+- [mblode/agent-skills](https://github.com/mblode/agent-skills) - Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills`
 
 ---
 
